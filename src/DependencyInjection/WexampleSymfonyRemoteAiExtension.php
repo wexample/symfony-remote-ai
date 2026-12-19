@@ -4,7 +4,6 @@ namespace Wexample\SymfonyRemoteAi\DependencyInjection;
 
 use Symfony\Component\DependencyInjection\Compiler\ServiceLocatorTagPass;
 use Symfony\Component\DependencyInjection\ContainerBuilder;
-use Symfony\Component\DependencyInjection\Reference;
 use Wexample\PhpRemoteAi\Class\AnthropicClient;
 use Wexample\PhpRemoteAi\Class\OllamaClient;
 use Wexample\PhpRemoteAi\Class\OpenAiClient;
@@ -76,7 +75,7 @@ class WexampleSymfonyRemoteAiExtension extends AbstractWexampleSymfonyExtension
         $types = [];
 
         foreach ($config['providers'] as $key => $provider) {
-            $clients[(string) $key] = new Reference(WexampleSymfonyRemoteExtension::SERVICE_CLIENT_PREFIX.self::CLIENT_PREFIX.$key);
+            $clients[(string) $key] = WexampleSymfonyRemoteExtension::getClientReference(self::CLIENT_PREFIX.$key);
             $types[(string) $key] = $provider['type'];
         }
 
