@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-remote-ai",
   "description": "The AI providers of a Symfony app — OpenAI and the services speaking its api, Anthropic, Ollama —, declared as symfony-remotes, their models asked through php-remote-ai",
-  "version": "6.0.0",
+  "version": "6.0.1",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -25,7 +25,7 @@
     "psr/container": "^1.1 || ^2.0",
     "wexample/php-remote": ">=5.0.0",
     "wexample/php-remote-ai": ">=4.0.0",
-    "wexample/symfony-helpers": ">=20.0.0",
+    "wexample/symfony-helpers": ">=20.1.0",
     "wexample/symfony-remote": ">=3.0.0"
   },
   "require-dev": {
